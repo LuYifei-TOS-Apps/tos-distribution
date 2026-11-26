@@ -1,0 +1,33 @@
+{
+  "id": "distribution",
+  "recipe": "distribution-v1",
+  "version": "3.1.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-distribution#readme",
+  "official": "https://github.com/distribution/distribution",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Distribution",
+      "auth": "CNCF Distribution contributors",
+      "descript": "Store and retrieve OCI container images in a NAS-hosted registry.",
+      "important": "Docker Registry API on NAS loopback port 19171. Repository data lives in an app-owned Docker volume.",
+      "release_note": "First TOS release, with the Registry v2 API and persistent image storage."
+    },
+    "zh-cn": {
+      "name": "Distribution",
+      "auth": "CNCF Distribution contributors",
+      "descript": "在 NAS 上运行 OCI 容器镜像仓库，支持推送和拉取镜像。",
+      "important": "Docker Registry API 监听 NAS 的本机回环端口 19171。镜像数据存放在应用的 Docker 卷中。",
+      "release_note": "首次发布 TOS 版本，提供 Registry v2 API 和持久化镜像存储。"
+    },
+    "zh-hk": {
+      "name": "Distribution",
+      "auth": "CNCF Distribution contributors",
+      "descript": "在 NAS 上執行 OCI 容器映像登錄檔，支援推送及拉取映像。",
+      "important": "Docker Registry API 監聽 NAS 的本機迴環連接埠 19171。映像資料存放在應用程式的 Docker 卷。",
+      "release_note": "首次發佈 TOS 版本，提供 Registry v2 API 及持久映像儲存。"
+    }
+  }
+}
