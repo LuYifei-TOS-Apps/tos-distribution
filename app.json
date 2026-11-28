@@ -1,7 +1,7 @@
 {
   "id": "distribution",
-  "recipe": "distribution-v2",
-  "version": "3.1.2.2",
+  "recipe": "distribution-v3",
+  "version": "3.1.2.3",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-distribution#readme",
   "official": "https://github.com/distribution/distribution",
@@ -13,21 +13,21 @@
       "auth": "CNCF Distribution contributors",
       "descript": "Store and retrieve OCI container images in a NAS-hosted registry.",
       "important": "Docker Registry API on NAS loopback port 19171. Repository data lives in the TOS application data directory.",
-      "release_note": "Run the Registry as a non-root user with storage under the TOS application data directory."
+      "release_note": "Fix the default App Center port mapping and use a transparent icon. The pinned Registry image has 8 high findings in the x86_64 scan; dependency remediation is pending."
     },
     "zh-cn": {
       "name": "Distribution",
       "auth": "CNCF Distribution contributors",
       "descript": "在 NAS 上运行 OCI 容器镜像仓库，支持推送和拉取镜像。",
       "important": "Docker Registry API 监听 NAS 的本机回环端口 19171。镜像数据保存在 TOS 应用数据目录。",
-      "release_note": "以非 root 用户运行 Registry，镜像数据保存在 TOS 应用数据目录。"
+      "release_note": "修复应用中心默认端口映射，图标改为透明背景。x86_64 镜像复扫有 8 条高危记录，依赖升级待处理。"
     },
     "zh-hk": {
       "name": "Distribution",
       "auth": "CNCF Distribution contributors",
       "descript": "在 NAS 上執行 OCI 容器映像登錄檔，支援推送及拉取映像。",
       "important": "Docker Registry API 監聽 NAS 的本機迴環連接埠 19171。映像資料存放在 TOS 應用程式資料目錄。",
-      "release_note": "以非 root 使用者執行 Registry，映像資料儲存於 TOS 應用程式資料目錄。"
+      "release_note": "修正應用中心預設連接埠映射，圖示改為透明背景。x86_64 映像複掃有 8 項高風險記錄，依賴升級待處理。"
     }
   }
 }
